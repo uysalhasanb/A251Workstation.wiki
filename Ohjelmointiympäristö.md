@@ -1,5 +1,4 @@
 # Sovelluskehitystyökalut
-
 * Visual Studio Code 
 * Visual Studio Community Edition
 * Git
@@ -8,9 +7,10 @@
 * Qt Designer
 * Bootstrap Studio
 * Node.js
+* Postman
+* Figma
 
 # Tietokantatyökalut
-
 * PostgreSQL
 * Microsoft SQL Server
 * PGAdmin
