@@ -15,9 +15,14 @@
 # Tekoäly
 Orange Data Mining
 
+# Paikkatiedot
+* QGIS
+* GRASS
+
 # Digitaalinen media
 * Fusion 360
 * Davinci Resolve 18 
 
 # Apuohjelmat
 * 7-zip
+
