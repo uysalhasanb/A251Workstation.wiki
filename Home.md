@@ -13,4 +13,7 @@ Käyttöjärjestelmä asennetaan USB-laitteelta ja se saadaan käynnistäväksi 
 Oppilaitoksen koneissa käynnistäminen USB-laitteelta on estetty BIOS-asetuksissa. Asennuksen mahdollistamiseksi on muutettava käynnistysasetuksia.
 
 Lenovo ThinkCentre M270 -koneessa BIOS-asetuksiin päästään seuraavasti:
+* Kun kone käynnistyy paina `F1` -näppäintä
+
 HP Elite Desk 800 G4 TWR -koneessa BIOS-asetuksia voidaan muuttaa seuraavalla tavalla:
+* Kun kone käynnistyy paina `F1` -näppäintä
